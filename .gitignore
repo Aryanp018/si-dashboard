@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# SQLite DB
+backend/*.db
+
+# Node
+frontend/**/node_modules/
+
+# Env files
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Uploads (local only)
+storage/uploads/
